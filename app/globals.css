@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  color-scheme: light;
+  background: #f8fafc;
+}
+
+body {
+  background: #f8fafc;
+  color: #0f172a;
+  font-family:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+::selection {
+  background: #c7d2fe;
+}
+
+/* Teks area & field: pastikan tinggi baris nyaman. */
+textarea {
+  line-height: 1.55;
+}
