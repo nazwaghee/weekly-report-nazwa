@@ -262,3 +262,6 @@ npx vercel@latest --prod
 - `[2026] - Week 1 - October copy.md` — contoh laporan asli (tidak diubah), dipakai sebagai referensi struktur/gaya.
 - `lib/style-reference.ts` — versi bersih contoh untuk prompt (tanpa Jira).
 - `lib/sample-mom.ts` — contoh MoM fiktif untuk tombol *Muat contoh*.
+
+
+test
